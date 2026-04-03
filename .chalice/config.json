@@ -1,0 +1,12 @@
+{
+    "version": "2.0",
+    "app_name": "chalice_app",
+    "stages": {
+        "python_version": "3.13",
+        "dev": {
+            "environment_variables": {
+                "APP_ENV": "development"
+            }
+        }
+    }
+}
