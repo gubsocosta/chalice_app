@@ -16,3 +16,12 @@ def index():
         )
     except Exception as e:
         raise BadRequestError("An error occurred: {}".format(str(e)))
+
+@api.route('/health', methods=['POST'])
+def health_check():
+    return Response(
+        body=json.dumps({'status': 'healthy'}),
+        status_code=200,
+        headers={'Content-Type': 'application/json'}
+    )
+    
